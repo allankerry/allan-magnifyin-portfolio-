@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#e3211b">
+  <meta name="description" content="Allan Kerry — web designer and developer creating thoughtful, responsive digital experiences.">
+  <title>Allan Kerry — Look Closer</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@700,800,900&f[]=clash-display@600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="nav" aria-label="Main navigation">
+    <a class="logo" href="#top" aria-label="Allan Kerry home"><span>ALLAN</span><span>KERRY<span class="logo-dot">.</span></span></a>
+    <nav class="links" aria-label="Sections">
+      <button type="button" data-dialog="work">Work</button>
+      <button type="button" data-dialog="about">About</button>
+      <button type="button" data-dialog="process">Process</button>
+      <button type="button" data-dialog="contact">Contact</button>
+    </nav>
+    <a class="nav-cta" href="mailto:allankerry100@gmail.com">LET'S TALK <span>↗</span></a>
+  </header>
+
+  <main class="hero" id="top">
+    <div class="topline"><span>PORTFOLIO — 2026</span><span class="topline-right">INDEPENDENT WEB DESIGN & DEVELOPMENT</span></div>
+    <div class="hero-layout" id="heroContent">
+      <section class="copy" aria-label="Introduction">
+        <h1>HI, I'M <em>Allan.</em><br>A WEB DESIGNER<br>&amp; DEVELOPER<br>WITH A CURIOUS MIND.</h1>
+        <p class="intro">I turn ideas into thoughtful digital experiences — from first sketch to the final line of code. I build <em>playful</em>, practical websites that look sharp and work beautifully on every screen. Look closer, there's more to discover.</p>
+        <div class="actions">
+          <button class="pill primary" type="button" data-dialog="work">SEE MY WORK <span>→</span></button>
+          <a class="pill secondary" href="mailto:allankerry100@gmail.com">LET'S TALK <span>↗</span></a>
+        </div>
+      </section>
+      <aside class="microcopy" aria-hidden="true">
+        <span>ALLAN KERRY / DIGITAL CRAFT</span>
+        <span>WEBSITE DESIGN</span><span>RESPONSIVE DEVELOPMENT</span><span>BUSINESS WEBSITES</span>
+        <span>HOTEL · RESTAURANT · REAL ESTATE</span><span>CORPORATE · SCHOOL</span>
+        <span>DISCOVER / PLAN / DESIGN / DEVELOP / REFINE</span>
+        <span>ALLANKERRY100@GMAIL.COM</span>
+      </aside>
+      <div class="secrets" aria-label="Hidden notes revealed by the magnifying glass">
+        <p class="secret secret-one" data-secret="0"><em>psst…</em> I'm open to your next idea. Let's build something good. ✦</p>
+        <p class="secret secret-two" data-secret="1"><b>CONCEPT WORK:</b> Hotel · Restaurant · Real Estate · Corporate · School</p>
+        <p class="secret secret-three" data-secret="2"><b>WHAT I DO:</b> Website design ✦ Responsive development ✦ Business websites</p>
+        <p class="secret secret-four" data-secret="3"><b>SAY HELLO:</b> allankerry100@gmail.com</p>
+      </div>
+    </div>
+
+    <div class="magnifier" id="magnifier" aria-hidden="true">
+      <div class="lens"><div class="lens-content" id="lensContent"></div><i class="lens-shine"></i></div>
+      <div class="neck"></div><div class="collar"></div><div class="grip"><i></i></div>
+    </div>
+
+    <footer class="bottomline">
+      <span>DESIGN &amp; BUILD BY ALLAN KERRY</span>
+      <span class="hint" id="hint">MOVE THE GLASS · FIND 4 SECRETS</span>
+      <span class="counter"><b id="count">0</b> OF 4 SECRETS FOUND <i class="dots"><i></i><i></i><i></i><i></i></i></span>
+    </footer>
+  </main>
+
+  <dialog class="info-dialog" id="infoDialog" aria-labelledby="dialogTitle">
+    <div class="dialog-inner">
+      <p class="dialog-kicker" id="dialogKicker">ALLAN KERRY / PORTFOLIO</p>
+      <h2 id="dialogTitle">Selected work</h2>
+      <p class="dialog-copy" id="dialogCopy"></p>
+      <a class="dialog-mail" href="mailto:allankerry100@gmail.com">SAY HELLO ↗</a>
+      <button class="close" type="button" id="closeDialog">CLOSE <span>×</span></button>
+    </div>
+  </dialog>
+  <script src="js/main.js"></script>
+</body>
+</html>
